@@ -1,0 +1,28 @@
+---
+description: 铁路路基设计编码规范和常用参考标准
+alwaysApply: true
+---
+
+# 铁路路基设计参考
+
+## 常用标准
+- 《铁路路基设计规范》(TB 10001)
+- 《铁路路基支挡结构设计规范》(TB 10025)
+- 《铁路特殊路基设计规范》(TB 10035)
+
+## 计算参数命名
+- 路基面宽度: subgrade_width
+- 边坡坡度: slope_ratio
+- 承载力: bearing_capacity_kpa
+- 填方量: fill_volume
+- 挖方量: cut_volume
+- 桩号: station_number
+
+## 坐标系
+- 使用 2000 国家大地坐标系 (CGCS2000)
+- 高程：1985 国家高程基准
+
+## 输出格式
+- 表格数据优先使用 pandas DataFrame 输出
+- 图表使用 matplotlib，标注完整轴标签和单位
+- 数值计算保留 3 位有效数字
